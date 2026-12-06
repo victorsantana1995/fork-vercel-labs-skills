@@ -11,10 +11,10 @@
     {
       "name": "find-skills",
       "description": "Find and install agent skills",
-      "source": "./",
+      "source": "./skills",
       "strict": false,
       "skills": [
-        "./skills/find-skills"
+        "./find-skills"
       ]
     }
   ]
